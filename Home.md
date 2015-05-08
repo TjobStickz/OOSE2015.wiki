@@ -1,4 +1,4 @@
-Slick2D Eclipse Tetris Projekt
+# Slick2D Eclipse Tetris Projekt
 
 
 [UML diagram](http://i.imgur.com/r9EYSdZ.png) (click to open)
@@ -15,7 +15,7 @@ Another important thing within the game is the storage array. Its an 2D array ma
 
 When the game is lost you can press enter to clear all the lines reset scores, and start over with the game
 
-Starting and playing the game !!!
+## Starting and playing the game !!!
 
 After clicking the "Tetris Game OOSE.jar" or running the code you will start the game right away.
 
