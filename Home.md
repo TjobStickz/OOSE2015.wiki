@@ -1,4 +1,4 @@
-# Slick2D Eclipse Tetris Projekt
+# Slick2D Eclipse Tetris Project
 
 
 [UML diagram](http://i.imgur.com/r9EYSdZ.png) (click to open)
