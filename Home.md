@@ -2,5 +2,5 @@ Welcome to the OOSE2015 wiki!
 
 We are making Tetris.
 
-[Class diagram](http://i.imgur.com/jwmhZK2.png)
+[Class diagram](http://i.imgur.com/r9EYSdZ.png)
 
